@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 Global AI Subscriptions &amp; CLI Quota Matrix (ChatGPT, Claude, Gemini, Grok)</title>
+  <meta name="description" content="Open-source 2026 technical reference comparing ChatGPT Go/Plus/Pro, Claude Pro/Max, Gemini Pro/Ultra 5x & 20x, and Grok tiers, plus Codex CLI & Google Antigravity region compliance and troubleshooting checklists." />
+  <meta name="robots" content="index,follow" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "2026 Global AI Subscriptions & Developer CLI Quota Matrix",
+    "inLanguage": "en",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "description": "Side-by-side comparison of 2026 AI coding and chat subscriptions with developer CLI quota limits, regional billing notes, and troubleshooting links."
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #111827;
+      --panel-alt: #172033;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --line: #243045;
+      --teal: #2dd4bf;
+      --blue: #60a5fa;
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #162544 0%, var(--bg) 55%);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 38px 20px 68px; }
+    header {
+      background: linear-gradient(135deg, #111c33 0%, #0f172a 100%);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 32px 34px;
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(45, 212, 191, 0.14);
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 30px; line-height: 1.25; }
+    .lead { margin: 0; color: var(--muted); font-size: 15.5px; max-width: 820px; }
+    .section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin-bottom: 22px;
+    }
+    h2 { margin: 0 0 10px; font-size: 20px; color: #fff; }
+    .sub { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .chip {
+      border: 1px solid var(--line);
+      background: var(--panel-alt);
+      color: var(--ink);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active, .chip:hover { background: var(--teal); color: #042f2e; border-color: var(--teal); }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 11px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--panel-alt); color: #e2e8f0; font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
+    a { color: var(--teal); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .card {
+      background: var(--panel-alt);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 16px; color: #fff; }
+    .card p { margin: 0 0 10px; font-size: 13.5px; color: var(--muted); }
+    .tag { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: rgba(96, 165, 250, 0.16); color: var(--blue); margin-bottom: 8px; }
+    ul.ref-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 8px 20px;
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+    }
+    ul.ref-list li { padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 13.5px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="eyebrow">2026 Open-Source Reference · GitLab Pages</span>
+      <h1>Global AI Subscriptions &amp; Developer CLI Quota Matrix (2026)</h1>
+      <p class="lead">A concise, regularly maintained comparison of official 2026 AI subscription plans across OpenAI (ChatGPT &amp; Codex), Anthropic (Claude), Google (Gemini &amp; Antigravity IDE), and xAI (Grok) — focused on real-world coding quotas, regional pricing parity, and developer error resolution.</p>
+    </header>
+
+    <section class="section">
+      <h2>1. Interactive 2026 AI Subscription Matrix</h2>
+      <p class="sub">Filter by provider or workload focus to compare official USD list prices, developer CLI allowances, and regional notes.</p>
+      <div class="controls" id="providerFilter">
+        <button class="chip active" type="button" data-p="all">All Providers</button>
+        <button class="chip" type="button" data-p="openai">OpenAI / Codex</button>
+        <button class="chip" type="button" data-p="google">Google / Antigravity</button>
+        <button class="chip" type="button" data-p="xai">xAI / Grok</button>
+        <button class="chip" type="button" data-p="compare">Cross-Platform</button>
+      </div>
+      <div class="table-wrap">
+        <table id="planTable">
+          <thead>
+            <tr>
+              <th>Plan / Tier</th>
+              <th>Official USD Reference</th>
+              <th>Coding &amp; Agentic Workload Fit</th>
+              <th>Deep-Dive Guide (ZH)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-p="openai">
+              <td><strong>ChatGPT Go</strong></td>
+              <td>$8 / mo</td>
+              <td>Entry-level daily Q&amp;A and light web search; lower reasoning &amp; coding cap than Plus.</td>
+              <td><a href="https://aiytw.com/guide/chatgpt-go-he-plus-you-shenme-qubie">ChatGPT Go vs Plus Breakdown →</a></td>
+            </tr>
+            <tr data-p="openai">
+              <td><strong>ChatGPT Plus (US / PH / EG / CL)</strong></td>
+              <td>$20 / mo ($10 US targeted promo)</td>
+              <td>Core personal developer plan: GPT flagship models + Codex CLI/Desktop access with identical feature parity across billing regions.</td>
+              <td><a href="https://aiytw.com/guide/chatgpt-gequ-dingyue-yu-meiqu-quanyi">Regional Parity &amp; Pricing Guide →</a></td>
+            </tr>
+            <tr data-p="openai">
+              <td><strong>ChatGPT Pro / Heavy Codex</strong></td>
+              <td>$100–$200 / mo</td>
+              <td>High-frequency Codex agentic coding, deep reasoning runs, and far higher sliding-window 429 headroom.</td>
+              <td><a href="https://aiytw.com/guide/chatgpt-plus-vs-pro">Plus vs Pro Developer Comparison →</a></td>
+            </tr>
+            <tr data-p="google">
+              <td><strong>Google AI Pro (Gemini Pro)</strong></td>
+              <td>$19.99 / mo</td>
+              <td>Long-context codebase analysis + starter Google Antigravity IDE quota + student verification options where eligible.</td>
+              <td><a href="https://aiytw.com/guide/gemini-xuesheng-renzheng-yu-pro-ultra-duibi">Gemini Student vs Pro/Ultra Guide →</a></td>
+            </tr>
+            <tr data-p="google">
+              <td><strong>Google AI Ultra 5x / 20x</strong></td>
+              <td>$99.99 / $199.99 / mo</td>
+              <td>5x or 20x model &amp; Google Antigravity IDE quotas for continuous multi-agent coding tasks.</td>
+              <td><a href="https://aiytw.com/guide/gemini-ultra-5x-20x-zenme-xuan">Gemini Pro vs Ultra 5x/20x Matrix →</a></td>
+            </tr>
+            <tr data-p="xai">
+              <td><strong>Grok Premium / Super / Ultra</strong></td>
+              <td>$30 / $100 / $200 / mo</td>
+              <td>Real-time X research + Grok reasoning models; supports cookie-based non-password activation workflows.</td>
+              <td><a href="https://aiytw.com/guide/grok-huiyuan-jiage">Grok Tier Pricing &amp; Cookie Guide →</a></td>
+            </tr>
+            <tr data-p="compare">
+              <td><strong>ChatGPT vs Claude vs Gemini</strong></td>
+              <td>$20 / mo bracket</td>
+              <td>Side-by-side strengths across daily coding, UI generation, long-context PDF/repo parsing, and multimodal tasks.</td>
+              <td><a href="https://aiytw.com/guide/chatgpt-claude-gemini-yusanjia-zenme-xuan">2026 Big-3 AI Selection Handbook →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>2. Developer CLI &amp; Account Troubleshooting Runbooks</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">OpenAI Codex CLI</span>
+          <h3>403 Forbidden, Port 1455 &amp; WSL2 Loopback Fixes</h3>
+          <p>Resolve stale <code>~/.codex/auth.json</code> tokens, Windows Hyper-V port 1455 reservation (<code>os error 10013</code>), and device-code login fallbacks.</p>
+          <a href="https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue">Open Codex 403/1455 Runbook →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Google Antigravity IDE</span>
+          <h3>Not Eligible Region Form, Stuck Loading &amp; 429 Caps</h3>
+          <p>Understand Google's dual account-region check, official country-change form, and <code>Setting Up Your Account</code> hang remediation.</p>
+          <a href="https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue">Open Antigravity Error Runbook →</a>
+        </article>
+        <article class="card">
+          <span class="tag">Billing &amp; Auth</span>
+          <h3>Stripe Card Declined &amp; Half-Price Promo Safety</h3>
+          <p>6 root causes behind Stripe checkout rejections plus why aggressive zero-yen trial loops risk account suspension.</p>
+          <a href="https://aiytw.com/guide/chatgpt-plus-yinhangka-beiju-zenme-ban">Open Stripe Decline Checklist →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3. Curated Chinese &amp; Bilingual Knowledge Base Links</h2>
+      <ul class="ref-list">
+        <li><a href="https://aiytw.com/guide">Full 30-Article AI Troubleshooting &amp; Plan Index (aiytw.com)</a></li>
+        <li><a href="https://aiytw.com/guide/chatgpt-plus-meiqu-banjia-10-meiyuan-gonglue">US $10 Half-Price ChatGPT Plus Rules &amp; Trial Pitfalls</a></li>
+        <li><a href="https://aiytw.com/guide/chatgpt-plus-chengpin-hao-gaibang-2fa-jiaocheng">Pre-Built Account Login, 2FA &amp; Password Hardening</a></li>
+        <li><a href="https://aiytw.com/guide/google-antigravity-diqu-shouxian-gaiqu-jiaocheng">Google Antigravity Region Change Form Walkthrough</a></li>
+        <li><a href="https://aiytw.com/guide/chatgpt-zhuomian-shouji-yanzheng-zenme-guo">ChatGPT Desktop Phone Required Prompt Fixes</a></li>
+        <li><a href="https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma">Codex SMS Verification Troubleshooting</a></li>
+        <li><a href="https://aiytw.com/guide/chatgpt-session-token-huoqu-shibai">ChatGPT /api/auth/session Empty {} Debugging</a></li>
+        <li><a href="https://aiytw.com/guide/gpt-daichong-chongzhi-jiaocheng">Non-Password CDK Self-Redemption Steps</a></li>
+        <li><a href="https://aiytw.com/guide/gpt-daichong-zenme-panduan-kaopu">7-Point Checklist to Vet Third-Party AI Recharge Services</a></li>
+        <li><a href="https://aiytw.com/guide/meiqu-apple-id-shiyong-yu-baocun">US Apple ID Anti-Lock Best Practices (App Store Only)</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>MIT Licensed Open-Source Reference · Companion Utilities:
+        <a href="https://ai-error-code-lookup.pages.dev/">AI CLI Error Lookup (Cloudflare Pages)</a> ·
+        <a href="https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/">AI CLI Handbook (Read the Docs)</a> ·
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">GitHub Pages Portal</a> ·
+        <a href="https://aiytw.com/">aiytw.com</a>
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('providerFilter').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-p]');
+      if (!btn) return;
+      document.querySelectorAll('#providerFilter .chip').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = btn.dataset.p;
+      document.querySelectorAll('#planTable tbody tr').forEach(row => {
+        row.style.display = (p === 'all' || row.dataset.p === p) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
